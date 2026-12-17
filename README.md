@@ -79,3 +79,9 @@ The complete workflow configuration is not publicly distributed. This repository
 ## Project Type
 
 **Personal AI Automation Project | 2026**
+
+## Acknowledgements
+
+This project was informed by Nick Saraev’s tutorial, [N8N FULL COURSE: Build & Sell AI Automations + Agents](https://youtu.be/2GZ2SNXWK-c). I adapted the workflow, added my own changes, and documented the resulting implementation for this project.
+---
+© 2026 Oluwawemimo Aboyeji. This repository contains my adaptations, implementation changes, documentation, and screenshots based on the acknowledged tutorial. Please credit this repository when reusing my contributions.
